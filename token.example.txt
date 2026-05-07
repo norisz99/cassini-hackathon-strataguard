@@ -1,0 +1,1 @@
+<ide kerül a Copernicus/CDSE Bearer token, ha nem környezeti változóból vagy titkosított tárolóból használod>

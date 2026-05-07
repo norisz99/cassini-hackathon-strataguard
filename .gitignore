@@ -1,0 +1,12 @@
+.env
+token.txt
+config/token.txt
+*.tif
+*.tiff
+__pycache__/
+.venv/
+node_modules/
+build/
+dist/
+*.pyc
+
